@@ -156,7 +156,7 @@ exceptiongroup==1.2.2
     #   pytest
 executing==2.1.0
     # via stack-data
-filelock==3.16.1
+filelock==4.3.0
     # via
     #   datasets
     #   huggingface-hub
