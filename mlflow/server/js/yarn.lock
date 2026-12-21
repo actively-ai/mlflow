@@ -3484,7 +3484,7 @@ __metadata:
 
 "@databricks/design-system@file:./vendor/design-system::locator=%40mlflow%2Fmlflow%40workspace%3A.":
   version: 1.0.0-7032265c
-  resolution: "@databricks/design-system@file:./vendor/design-system#./vendor/design-system::hash=5fbc9b&locator=%40mlflow%2Fmlflow%40workspace%3A."
+  resolution: "@databricks/design-system@file:./vendor/design-system#./vendor/design-system::hash=e076e4&locator=%40mlflow%2Fmlflow%40workspace%3A."
   dependencies:
     "@ant-design/icons": "npm:^4.7.0"
     "@babel/runtime": "npm:^7.26.0"
@@ -3526,7 +3526,7 @@ __metadata:
     moment: ^2.25.3
     react: "*"
     react-dom: "*"
-  checksum: 10c0/0c38354ffe8832ebf123173025e7c77246eeeff4f489fc8b4cfd22228e6f0cd8fcc24848aa9b25bb2b38972ae04eabc72896fdca9d0b0277eca6cefedc3eebcd
+  checksum: 10c0/c497da919a5fb28c431279fb7d4314387cd0428d088e459954f03db747b476decff4af6cb06ad454d8b14d8c87b2cc7dfc386c51921869c2b411aa303b9c910b
   languageName: node
   linkType: hard
 
@@ -5345,7 +5345,7 @@ __metadata:
     moment: "npm:2.31.0"
     msw: "npm:^0.39.2"
     pako: "npm:0.2.7"
-    papaparse: "npm:^5.3.2"
+    papaparse: "npm:^5.7.1"
     parcoord-es: "npm:^2.2.10"
     plotly.js: "npm:2.25.2"
     prettier: "npm:^2.8.0"
@@ -24637,10 +24637,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"papaparse@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "papaparse@npm:5.3.2"
-  checksum: 10c0/fdc50cae03fdf94fa2b78da86fe18fa53ca36753ccd6619ca7f738df097cdd2cbf572a9c048a72c05118db7cf0ccb25d574f39a720c5e1a8d8c6903b0fd30765
+"papaparse@npm:^5.7.1":
+  version: 5.7.1
+  resolution: "papaparse@npm:5.7.1"
+  checksum: 10c0/623319ba95fb35b3d1b105810649545e2e615b842c4ed2fb76217640a0e3343f51ef09163b32bff8df9f47efaa7e528457773da5b434fbf95beee742f3854a1b
   languageName: node
   linkType: hard
 
