@@ -448,7 +448,7 @@ py4j==0.10.9.7
     # via
     #   hyperopt
     #   pyspark
-pyarrow==17.0.0
+pyarrow==26.0.1
     # via
     #   -r core-requirements.txt
     #   datasets
